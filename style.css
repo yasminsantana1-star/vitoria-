@@ -1,0 +1,14 @@
+a{
+    color: aqua;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: antiquewhite;
+}
+hr {
+    border: black;
+    height: 50PX;
+    background-color: #ccc;
+    margin: 100PX 0;
+}
